@@ -1,10 +1,12 @@
 import React from "react";
+import Image from "next/image";
 
 export default function Hero() {
     return (
         <section className="relative h-screen w-full">
-            <img
-                alt="Hero Background"
+            <Image
+                src="https://wallpapers.com/images/hd/real-estate-modern-white-house-dcxpp5xsw4e7wqgc.jpg"
+                alt="Hero Background" width={1920} height={1080}
                 className="absolute inset-0 h-full w-full object-cover"
             />
 
